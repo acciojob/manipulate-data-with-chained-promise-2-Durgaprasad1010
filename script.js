@@ -1,9 +1,10 @@
-//your JS code here. If required.
 function manipulateData() {
   const output = document.getElementById("output");
 
   return new Promise((resolve) => {
-    resolve([1, 2, 3, 4]);
+    setTimeout(() => {
+      resolve([1, 2, 3, 4]);
+    }, 3000);
   })
     .then((arr) => {
       return new Promise((resolve) => {
